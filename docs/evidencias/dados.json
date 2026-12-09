@@ -1,7 +1,7 @@
 {
-  "imported_at": "2026-12-03T09:07:18.133519+00:00",
-  "sha256": "d059c469e4f896fd9c3e46f540e9cc3af486742b5aed98624d8df70522d4bf47",
-  "total": 48059,
+  "imported_at": "2026-12-09T22:30:23.412816+00:00",
+  "sha256": "ffce9bae1a650db9fd8a62c354d92f03195870ec2848badae4ab3fd0493b4c68",
+  "total": 48057,
   "cities": [
     {
       "city": "Morrinhos",
@@ -38,8 +38,8 @@
     {
       "city": "São Paulo",
       "uf": "SP",
-      "count": 653,
-      "mapped": 538,
+      "count": 654,
+      "mapped": 539,
       "list_only": 115,
       "example_cnes": "5576989"
     }
