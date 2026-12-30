@@ -4,9 +4,9 @@
   "catalog_url": "https://dadosabertos.saude.gov.br/dataset/unidades-basicas-de-saude-ubs",
   "source_updated_at": null,
   "discovery": "recurso oficial fixo; catálogo indisponível",
-  "updated_at": "2026-12-23T14:56:03.728496+00:00",
-  "count": 48067,
-  "sha256": "f7f39374478961992a736781ca71c2ca2b347a06a396d63b3fdca776861ad6e8",
+  "updated_at": "2026-12-30T15:14:56.399864+00:00",
+  "count": 48070,
+  "sha256": "74449a6cdf19df5b2919fa914aa9243c539aa066841bd0f3123d3c5834775b1b",
   "source_fields": [
     "BAIRRO",
     "CNES",
@@ -19,7 +19,7 @@
   ],
   "per_state": {
     "AC": 283,
-    "AL": 1006,
+    "AL": 1007,
     "AM": 714,
     "AP": 163,
     "BA": 4478,
@@ -28,11 +28,11 @@
     "ES": 952,
     "GO": 1628,
     "MA": 2399,
-    "MG": 6191,
+    "MG": 6192,
     "MS": 708,
     "MT": 1071,
     "PA": 1859,
-    "PB": 1796,
+    "PB": 1797,
     "PE": 3034,
     "PI": 1289,
     "PR": 2393,
@@ -47,8 +47,8 @@
     "TO": 461
   },
   "coordinates": {
-    "validada_malha_ibge": 44045,
-    "fora_do_municipio": 2103,
+    "validada_malha_ibge": 44049,
+    "fora_do_municipio": 2102,
     "ausente": 1919
   },
   "municipality_source": "https://servicodados.ibge.gov.br/api/v1/localidades/municipios",
